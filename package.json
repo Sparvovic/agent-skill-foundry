@@ -1,0 +1,28 @@
+{
+  "name": "agent-skill-foundry",
+  "version": "0.1.0",
+  "description": "Local-first toolkit for turning repeatable AI-agent workflows into validated, publishable skills.",
+  "type": "module",
+  "bin": {
+    "agent-skill-foundry": "./src/cli.mjs"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs validate examples/good-skill --out validation/good-skill-report.md",
+    "demo:bad": "node src/cli.mjs validate examples/bad-skill --out validation/bad-skill-report.md --no-fail",
+    "test": "node --test",
+    "validate": "npm test && npm run demo && npm run demo:bad"
+  },
+  "keywords": [
+    "codex",
+    "agent-skills",
+    "claude-code",
+    "ai-agents",
+    "developer-tools",
+    "skill-validation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

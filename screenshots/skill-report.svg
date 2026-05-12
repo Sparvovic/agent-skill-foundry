@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Skill Foundry report mock screenshot</title>
+  <desc id="desc">A polished report view showing a skill quality score, findings, and Codex usage guidance.</desc>
+  <rect width="1200" height="720" fill="#f7f7f2"/>
+  <rect x="72" y="64" width="1056" height="592" rx="18" fill="#ffffff" stroke="#d7d7ce"/>
+  <text x="112" y="128" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#202124">Agent Skill Foundry Report</text>
+  <text x="112" y="168" font-family="Inter, Arial, sans-serif" font-size="18" fill="#64675f">release-note-review · publishable skill quality gate</text>
+  <circle cx="986" cy="148" r="70" fill="#174f45"/>
+  <text x="986" y="160" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">91</text>
+  <text x="986" y="190" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" fill="#dff4ec">excellent</text>
+  <rect x="112" y="220" width="304" height="120" rx="12" fill="#eef6f2"/>
+  <rect x="448" y="220" width="304" height="120" rx="12" fill="#f6f2e8"/>
+  <rect x="784" y="220" width="304" height="120" rx="12" fill="#eef1f6"/>
+  <text x="136" y="262" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#174f45">Trigger clarity</text>
+  <text x="136" y="296" font-family="Inter, Arial, sans-serif" font-size="15" fill="#31413d">Specific, action-oriented, scoped.</text>
+  <text x="472" y="262" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#5f4520">Validation</text>
+  <text x="472" y="296" font-family="Inter, Arial, sans-serif" font-size="15" fill="#4b4132">Test command required before final output.</text>
+  <text x="808" y="262" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#223f64">Safety</text>
+  <text x="808" y="296" font-family="Inter, Arial, sans-serif" font-size="15" fill="#334052">No destructive git or secret handling.</text>
+  <text x="112" y="404" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#202124">Findings</text>
+  <text x="112" y="448" font-family="Inter, Arial, sans-serif" font-size="17" fill="#3b3d38">OK · Skill passes the current quality gate.</text>
+  <text x="112" y="486" font-family="Inter, Arial, sans-serif" font-size="17" fill="#3b3d38">INFO · Examples and references are linked from SKILL.md.</text>
+  <text x="112" y="548" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#202124">Codex next step</text>
+  <rect x="112" y="576" width="720" height="42" rx="8" fill="#202124"/>
+  <text x="136" y="604" font-family="IBM Plex Mono, Consolas, monospace" font-size="15" fill="#f7f7f2">node src/cli.mjs validate examples/good-skill --out validation/report.md</text>
+</svg>
